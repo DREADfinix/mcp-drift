@@ -1,0 +1,39 @@
+{
+  "name": "mcp-drift",
+  "version": "0.1.0",
+  "description": "Detect silent changes in live MCP server tool definitions before your agent trusts them.",
+  "type": "module",
+  "bin": {
+    "mcp-drift": "./bin/mcp-drift.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "security",
+    "rug-pull",
+    "prompt-injection",
+    "tool-poisoning",
+    "ai-agents"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DREADfinix/mcp-drift.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DREADfinix/mcp-drift/issues"
+  },
+  "homepage": "https://github.com/DREADfinix/mcp-drift#readme"
+}
