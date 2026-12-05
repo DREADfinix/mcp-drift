@@ -50,6 +50,8 @@ mcp-drift snapshot filesystem -- npx -y @modelcontextprotocol/server-filesystem 
 
 This writes `.mcp-drift/filesystem.json` and prints the path, tool count, and server version. Commit the file.
 
+A baseline records every tool description and the exact launch command. Do not commit a baseline from a private server to a public repository. Add `.mcp-drift/` to `.gitignore` there, or keep the baseline in a private repo.
+
 Check the same server later:
 
 ```sh
